@@ -2,6 +2,22 @@ Welcome to the ITOHSOFT wiki!
 
 ノート
 ----
+
+2020/05/04 シーン遷移とフォルダ構成
+```
+    Scenes/
+        Boot.unity
+        OutGame/
+            Splash.unity
+                Logo
+                Title
+        InGame/
+            Scenario/
+                [Prologue.unity]
+                Stage1.unity
+                Stage2.unity
+```
+
 2020/05/03 入力ソース
 ```
         ＝＝＝＝＝＝＝＝
