@@ -52,6 +52,7 @@ Welcome to the ITOHSOFT wiki!
             if(log.Vertical * prev < 0.0f)     log.Vertical = 0.0f // 飽和
         }
 
+    // 論理入力が 1 なら Forward
     if(log.Vertical >= 1.0f)    message |= kForward;
 ```
 
