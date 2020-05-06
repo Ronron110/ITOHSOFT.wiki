@@ -29,20 +29,27 @@ Welcome to the ITOHSOFT wiki!
 
     phy は物理入力 (Input.Vertical)
     log は論理入力
+    T は論理入力が目標値に動くための変化量
 
         // ＋の有効域
-        phy.Vertical > effectiveZone
+        if(phy.Vertical > effectiveZone)
+        {
             // 論理入力の値を加算（タイムスケール）
             log.Vertical += T / timeScale
             if(log.Vertical > 1.0f)     log.Vertical = 1.0f // 飽和
         // －の有効域
+        }
         else if(phy.Vertical < -effectiveZone)
+        {
             // 今のところ何もなし
+        }
         // 絶対値がデッドゾーン未満（ニュートラル）
         else if(Mathf.abs(phy.Vertical) < deadZone)  // neutral
+        {
             // 論理入力を原点の方向に移動させる
             log.Vertical += (T / timeScale) * (-Mathf.Sign(log.Vertical))
             if(log.Vertical < 0.0f)     log.Vertical = 0.0f // 飽和
+        }
 
     if(log.Vertical >= 1.0f)    message |= kForward;
 ```
