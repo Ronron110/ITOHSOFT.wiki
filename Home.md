@@ -4,6 +4,8 @@ Welcome to the ITOHSOFT wiki!
 ----
 
 2020/05/06 物理入力を論理入力にするロジック
+----
+
 アナログスティックの感度は外部デバイスに依存するので、それに依存しない感度の調整をソフト側で実装できるようにする。
 ```
     物理入力
@@ -43,9 +45,10 @@ Welcome to the ITOHSOFT wiki!
             if(log.Vertical < 0.0f)     log.Vertical = 0.0f // 飽和
 
     if(log.Vertical >= 1.0f)    message |= kForward;
-
+```
 
 2020/05/04 シーン遷移とフォルダ構成
+----
 ```
     Scenes/
         Boot.unity
@@ -61,6 +64,7 @@ Welcome to the ITOHSOFT wiki!
 ```
 
 2020/05/03 入力ソース
+----
 ```
         ＝＝＝＝＝＝＝＝
         Mode = (走りモードになったかどうか）？ Run : Walk
