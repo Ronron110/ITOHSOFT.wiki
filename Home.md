@@ -47,8 +47,9 @@ Welcome to the ITOHSOFT wiki!
         else if(Mathf.abs(phy.Vertical) < deadZone)  // neutral
         {
             // 論理入力を原点の方向に移動させる
+            float prev = log.Vertical
             log.Vertical += (T / timeScale) * (-Mathf.Sign(log.Vertical))
-            if(log.Vertical < 0.0f)     log.Vertical = 0.0f // 飽和
+            if(log.Vertical * prev < 0.0f)     log.Vertical = 0.0f // 飽和
         }
 
     if(log.Vertical >= 1.0f)    message |= kForward;
